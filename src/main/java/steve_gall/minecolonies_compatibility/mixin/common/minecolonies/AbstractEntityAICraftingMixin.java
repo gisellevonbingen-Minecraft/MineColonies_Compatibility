@@ -71,7 +71,7 @@ public abstract class AbstractEntityAICraftingMixin<J extends AbstractJobCrafter
 
 		if (this.minecolonies_compatibility$craftingModule instanceof ICraftingModuleWithExternalWorkingBlocks module && module.needWorkingBlock(recipeStorage))
 		{
-			module.requestFindWorkingBlocks(this.worker);
+			module.requestFindWorkingBlocks();
 			var pos = module.getRecipeWorkingBlocks(recipeStorage).findAny().orElse(null);
 
 			if (pos != null)

@@ -11,13 +11,11 @@ import java.util.stream.Stream;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
-import com.minecolonies.api.colony.ICitizenData;
 import com.minecolonies.api.colony.buildings.modules.IBuildingEventsModule;
 import com.minecolonies.api.colony.buildings.modules.ICreatesResolversModule;
 import com.minecolonies.api.colony.requestsystem.request.IRequest;
 import com.minecolonies.api.colony.requestsystem.requestable.IDeliverable;
 import com.minecolonies.api.colony.requestsystem.resolver.IRequestResolver;
-import com.minecolonies.api.entity.citizen.AbstractEntityCitizen;
 import com.minecolonies.api.util.ItemStackUtils;
 import com.minecolonies.api.util.NBTUtils;
 import com.minecolonies.api.util.Tuple;
@@ -290,13 +288,6 @@ public class NetworkStorageModule extends AbstractModuleWithExternalWorkingBlock
 	{
 		this.removeWorkingBlock(view.getPos());
 		this.directions.remove(view.getPos());
-	}
-
-	@Override
-	protected @Nullable AbstractEntityCitizen getPathFindingCitizen()
-	{
-		var citizens = this.building.getAllAssignedCitizen();
-		return citizens.stream().findAny().flatMap(ICitizenData::getEntity).orElse(null);
 	}
 
 	@Override

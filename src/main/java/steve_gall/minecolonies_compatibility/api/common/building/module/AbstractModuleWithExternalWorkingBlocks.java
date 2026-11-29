@@ -14,13 +14,12 @@ import com.minecolonies.api.colony.buildings.modules.IPersistentModule;
 import com.minecolonies.api.colony.buildings.modules.ITickingModule;
 import com.minecolonies.api.entity.citizen.AbstractEntityCitizen;
 import com.minecolonies.api.util.BlockPosUtil;
-import com.minecolonies.core.entity.pathfinding.Pathfinding;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
-import steve_gall.minecolonies_compatibility.api.common.entity.pathfinding.WorkingBlocksPathResult;
+import steve_gall.minecolonies_compatibility.api.common.entity.pathfinding.AreaSearch;
 import steve_gall.minecolonies_compatibility.core.common.MineColoniesCompatibility;
 
 public abstract class AbstractModuleWithExternalWorkingBlocks extends AbstractBuildingModule implements IModuleWithExternalWorkingBlocks, ITickingModule, IPersistentModule
@@ -28,7 +27,7 @@ public abstract class AbstractModuleWithExternalWorkingBlocks extends AbstractBu
 	public static final String TAG_REGISTERED_POSITIONS = MineColoniesCompatibility.rl("registered_positions").toString();
 
 	private final Set<BlockPos> workingPositions = new HashSet<>();
-	private WorkingBlocksPathResult pathReuslt;
+	private final AreaSearch workingBlockSearch = new AreaSearch();
 
 	public AbstractModuleWithExternalWorkingBlocks()
 	{
@@ -51,39 +50,26 @@ public abstract class AbstractModuleWithExternalWorkingBlocks extends AbstractBu
 	@Override
 	public boolean requestFindWorkingBlocks()
 	{
-		var worker = this.getPathFindingCitizen();
-		return this.requestFindWorkingBlocks(worker);
+		return this.workingBlockSearch.request(this::createFindWorkingBlocksTask, this::applyFindWorkingBlocksResult);
 	}
 
-	@Override
-	public boolean requestFindWorkingBlocks(@Nullable AbstractEntityCitizen citizen)
+	protected void applyFindWorkingBlocksResult(Iterable<BlockPos> positions)
 	{
-		if (this.pathReuslt == null)
+		for (var pos : positions)
 		{
-			this.pathReuslt = this.createWorkingBlocksFindPath(citizen).getResult();
-			this.pathReuslt.startJob(Pathfinding.getExecutor());
-			return true;
-		}
-		else if (this.pathReuslt.isDone())
-		{
-			for (var pos : this.pathReuslt.positions)
+			if (this.workingPositions.add(pos))
 			{
-				if (this.workingPositions.add(pos))
-				{
-					this.onWorkingBlockAdded(pos);
-				}
-
+				this.onWorkingBlockAdded(pos);
 			}
 
-			this.pathReuslt = null;
-			this.markDirty();
-			return false;
-		}
-		else
-		{
-			return true;
 		}
 
+		this.markDirty();
+	}
+
+	protected void cancelWorkingBlockSearch()
+	{
+		this.workingBlockSearch.cancel();
 	}
 
 	@Override

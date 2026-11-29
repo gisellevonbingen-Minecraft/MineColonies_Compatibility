@@ -6,51 +6,20 @@ import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
 
 import com.minecolonies.api.colony.buildings.modules.IModuleWithExternalBlocks;
-import com.minecolonies.api.entity.citizen.AbstractEntityCitizen;
-import com.minecolonies.api.research.util.ResearchConstants;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.state.BlockState;
-import net.minecraft.world.level.levelgen.structure.BoundingBox;
-import steve_gall.minecolonies_compatibility.api.common.entity.pathfinding.PathJobFindWorkingBlocks;
-import steve_gall.minecolonies_compatibility.api.common.entity.pathfinding.WorkingBlocksPathResult;
+import steve_gall.minecolonies_compatibility.api.common.entity.pathfinding.AreaSearch;
+import steve_gall.minecolonies_compatibility.api.common.entity.pathfinding.AreaSearch.SearchTask;
 
 public interface IModuleWithExternalWorkingBlocks extends IModuleWithExternalBlocks
 {
-	default @NotNull PathJobFindWorkingBlocks<?> createWorkingBlocksFindPath(@Nullable AbstractEntityCitizen citizen)
-	{
-		return this.createWorkingBlocksFindPath(citizen, this.createPathResult(citizen));
-	}
-
-	default @NotNull PathJobFindWorkingBlocks<?> createWorkingBlocksFindPath(@Nullable AbstractEntityCitizen citizen, WorkingBlocksPathResult result)
+	default SearchTask createFindWorkingBlocksTask()
 	{
 		var building = this.getBuilding();
 		var corners = building.getCorners();
-		var colony = building.getColony();
-		var job = new PathJobFindWorkingBlocks<>(colony.getWorld(), citizen != null ? citizen.blockPosition() : building.getID(), BoundingBox.fromCorners(corners.getA(), corners.getB()), citizen, result);
-
-		if (citizen != null)
-		{
-			job.setPathingOptions(citizen.getNavigation().getPathingOptions());
-		}
-		else
-		{
-			var researchEffects = colony.getResearchManager().getResearchEffects();
-			var options = job.getPathingOptions();
-			options.setEnterDoors(true);
-			options.setCanOpenDoors(true);
-			options.setCanUseRails(researchEffects.getEffectStrength(ResearchConstants.RAILS) > 0);
-			options.setCanClimbAdvanced(researchEffects.getEffectStrength(ResearchConstants.VINES) > 0);
-		}
-
-		return job;
-	}
-
-	@NotNull
-	default WorkingBlocksPathResult createPathResult(@Nullable AbstractEntityCitizen citizen)
-	{
-		return new WorkingBlocksPathResult(this);
+		return AreaSearch.startCorners(building.getColony().getWorld(), corners.getA(), corners.getB(), this::isWorkingBlock);
 	}
 
 	/**
@@ -58,13 +27,6 @@ public interface IModuleWithExternalWorkingBlocks extends IModuleWithExternalBlo
 	 * @return true if finding path
 	 */
 	boolean requestFindWorkingBlocks();
-
-	/**
-	 *
-	 * @param citizen
-	 * @return true if finding path
-	 */
-	boolean requestFindWorkingBlocks(@Nullable AbstractEntityCitizen citizen);
 
 	boolean addWorkingBlock(@Nullable BlockPos pos);
 

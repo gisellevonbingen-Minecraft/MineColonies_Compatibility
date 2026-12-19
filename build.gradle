@@ -49,6 +49,7 @@ minecraft {
         }
 
         client {
+            property "mixin.debug.export", "true"
             taskName "forge_client"
             property "mixin.env.remapRefMap", "true"
             property "mixin.env.refMapRemappingFile", "${projectDir}/build/createSrgToMcp/output.srg"

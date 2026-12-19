@@ -61,6 +61,7 @@ runs {
     }
 
     client {
+        systemProperty "mixin.debug.export", "true"
         systemProperty "forge.enabledGameTestNamespaces", project.mod_id
     }
 

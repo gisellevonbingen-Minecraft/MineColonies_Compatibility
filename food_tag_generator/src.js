@@ -57,6 +57,48 @@ let foods = {
 		],
 		"great_food": []
 	},
+	"croptopia": {
+		"fine_food": [
+			"corn_bread",
+			"french_fries",
+			"grilled_cheese",
+			"leek_soup",
+			"oatmeal",
+			"roasted_asparagus",
+			"scrambled_eggs",
+			"steamed_broccoli",
+			"steamed_green_beans",
+			"steamed_rice"
+		],
+		"decent_food": [
+			"beetroot_salad",
+			"borscht",
+			"caesar_salad",
+			"carnitas",
+			"chicken_and_dumplings",
+			"chicken_and_rice",
+			"cornish_pasty",
+			"enchilada",
+			"fish_and_chips",
+			"pumpkin_soup",
+			"quiche",
+			"sushi"
+		],
+		"great_food": [
+			"beef_stir_fry",
+			"beef_wellington",
+			"cashew_chicken",
+			"croque_madame",
+			"eggplant_parmesan",
+			"goulash",
+			"ratatouille",
+			"shepherds_pie",
+			"stuffed_artichoke",
+			"stuffed_poblanos",
+			"supreme_pizza",
+			"tofu_and_dumplings"
+		]
+	},
 	"culturaldelights": {
 		"excluded": [],
 		"fine_food": [
@@ -307,6 +349,98 @@ let foods = {
 			"creamy_pasta_with_chicken_cuts",
 			"creamy_pasta_with_ham",
 			"loaded_hamburger"
+		]
+	},
+	"mynethersdelight": {
+		"fine_food": [
+			"hotdog"
+		],
+		"decent_food": [
+			"bacon-wrapped_sausage_on_a_stick",
+			"chilidog",
+			"crimson_stroganoff",
+			"egg_soup",
+			"ghast_salad",
+			"giant_takoyaki",
+			"nether_burger",
+			"plate_of_stuffed_hoglin",
+			"plate_of_stuffed_hoglin_ham",
+			"red_loin_on_a_stick",
+			"sausage_and_potatoes",
+			"scotch_eggs",
+			"strider_stew",
+			"strider_with_grilled_fungus",
+			"twisted_ghasta"
+		],
+		"great_food": [
+			"breakfast_sampler",
+			"plate_of_stuffed_hoglin_snout"
+		]
+	},
+	"nethersdelight": {
+		"fine_food": [
+			"nether_skewer"
+		],
+		"decent_food": [
+			"grilled_strider",
+			"plate_of_stuffed_hoglin_ham",
+			"plate_of_stuffed_hoglin_roast",
+			"strider_moss_stew"
+		],
+		"great_food": [
+			"plate_of_stuffed_hoglin_snout"
+		]
+	},
+	"pamhc2foodcore": {
+		"fine_food": [
+			"baconandeggsitem",
+			"carrotbreaditem",
+			"carrotsoupitem",
+			"friedchickenitem",
+			"pickledbeetsitem",
+			"potatosoupitem",
+			"pumpkinbreaditem"
+		],
+		"decent_food": [
+			"applepieitem",
+			"chickenpotpieitem",
+			"fishandchipsitem",
+			"macncheeseitem",
+			"potroastitem",
+			"stewitem"
+		],
+		"great_food": []
+	},
+	"pamhc2foodextended": {
+		"fine_food": [
+			"creamedcornitem",
+			"creamofmushroomitem",
+			"herbbutterparsnipsitem",
+			"omeletitem",
+			"roastedrootveggiemedleyitem"
+		],
+		"decent_food": [
+			"bbqchickenpizzaitem",
+			"beansandriceitem",
+			"beefwellingtonitem",
+			"eggsaladitem",
+			"friedriceitem",
+			"mushroomrisottoitem",
+			"potatoandcheesepirogiitem",
+			"vegetablesoupitem"
+		],
+		"great_food": [
+			"avocadoburritoitem",
+			"baconpancakesitem",
+			"beetburgeritem",
+			"chickenchowmeinitem",
+			"chickengumboitem",
+			"chickennoodlesoupitem",
+			"eggsbenedictitem",
+			"lasagnaitem",
+			"padthaiitem",
+			"stuffedchilipeppersitem",
+			"teriyakichickenitem"
 		]
 	},
 	"tconstruct": {

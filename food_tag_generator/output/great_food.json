@@ -10,6 +10,54 @@
 		},
 		{
 			"required": false,
+			"id": "croptopia:beef_stir_fry"
+		},
+		{
+			"required": false,
+			"id": "croptopia:beef_wellington"
+		},
+		{
+			"required": false,
+			"id": "croptopia:cashew_chicken"
+		},
+		{
+			"required": false,
+			"id": "croptopia:croque_madame"
+		},
+		{
+			"required": false,
+			"id": "croptopia:eggplant_parmesan"
+		},
+		{
+			"required": false,
+			"id": "croptopia:goulash"
+		},
+		{
+			"required": false,
+			"id": "croptopia:ratatouille"
+		},
+		{
+			"required": false,
+			"id": "croptopia:shepherds_pie"
+		},
+		{
+			"required": false,
+			"id": "croptopia:stuffed_artichoke"
+		},
+		{
+			"required": false,
+			"id": "croptopia:stuffed_poblanos"
+		},
+		{
+			"required": false,
+			"id": "croptopia:supreme_pizza"
+		},
+		{
+			"required": false,
+			"id": "croptopia:tofu_and_dumplings"
+		},
+		{
+			"required": false,
 			"id": "culturaldelights:chicken_taco"
 		},
 		{
@@ -211,6 +259,62 @@
 		{
 			"required": false,
 			"id": "moredelight:loaded_hamburger"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:breakfast_sampler"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:plate_of_stuffed_hoglin_snout"
+		},
+		{
+			"required": false,
+			"id": "nethersdelight:plate_of_stuffed_hoglin_snout"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:avocadoburritoitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:baconpancakesitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:beetburgeritem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:chickenchowmeinitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:chickengumboitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:chickennoodlesoupitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:eggsbenedictitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:lasagnaitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:padthaiitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:stuffedchilipeppersitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:teriyakichickenitem"
 		},
 		{
 			"required": false,

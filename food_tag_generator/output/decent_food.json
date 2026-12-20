@@ -34,6 +34,54 @@
 		},
 		{
 			"required": false,
+			"id": "croptopia:beetroot_salad"
+		},
+		{
+			"required": false,
+			"id": "croptopia:borscht"
+		},
+		{
+			"required": false,
+			"id": "croptopia:caesar_salad"
+		},
+		{
+			"required": false,
+			"id": "croptopia:carnitas"
+		},
+		{
+			"required": false,
+			"id": "croptopia:chicken_and_dumplings"
+		},
+		{
+			"required": false,
+			"id": "croptopia:chicken_and_rice"
+		},
+		{
+			"required": false,
+			"id": "croptopia:cornish_pasty"
+		},
+		{
+			"required": false,
+			"id": "croptopia:enchilada"
+		},
+		{
+			"required": false,
+			"id": "croptopia:fish_and_chips"
+		},
+		{
+			"required": false,
+			"id": "croptopia:pumpkin_soup"
+		},
+		{
+			"required": false,
+			"id": "croptopia:quiche"
+		},
+		{
+			"required": false,
+			"id": "croptopia:sushi"
+		},
+		{
+			"required": false,
 			"id": "culturaldelights:beef_burrito"
 		},
 		{
@@ -407,6 +455,138 @@
 		{
 			"required": false,
 			"id": "moredelight:steak_sandwich"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:bacon-wrapped_sausage_on_a_stick"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:chilidog"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:crimson_stroganoff"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:egg_soup"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:ghast_salad"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:giant_takoyaki"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:nether_burger"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:plate_of_stuffed_hoglin"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:plate_of_stuffed_hoglin_ham"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:red_loin_on_a_stick"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:sausage_and_potatoes"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:scotch_eggs"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:strider_stew"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:strider_with_grilled_fungus"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:twisted_ghasta"
+		},
+		{
+			"required": false,
+			"id": "nethersdelight:grilled_strider"
+		},
+		{
+			"required": false,
+			"id": "nethersdelight:plate_of_stuffed_hoglin_ham"
+		},
+		{
+			"required": false,
+			"id": "nethersdelight:plate_of_stuffed_hoglin_roast"
+		},
+		{
+			"required": false,
+			"id": "nethersdelight:strider_moss_stew"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:applepieitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:chickenpotpieitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:fishandchipsitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:macncheeseitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:potroastitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:stewitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:bbqchickenpizzaitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:beansandriceitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:beefwellingtonitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:eggsaladitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:friedriceitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:mushroomrisottoitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:potatoandcheesepirogiitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:vegetablesoupitem"
 		},
 		{
 			"required": false,

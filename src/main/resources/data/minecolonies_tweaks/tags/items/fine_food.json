@@ -34,6 +34,46 @@
 		},
 		{
 			"required": false,
+			"id": "croptopia:corn_bread"
+		},
+		{
+			"required": false,
+			"id": "croptopia:french_fries"
+		},
+		{
+			"required": false,
+			"id": "croptopia:grilled_cheese"
+		},
+		{
+			"required": false,
+			"id": "croptopia:leek_soup"
+		},
+		{
+			"required": false,
+			"id": "croptopia:oatmeal"
+		},
+		{
+			"required": false,
+			"id": "croptopia:roasted_asparagus"
+		},
+		{
+			"required": false,
+			"id": "croptopia:scrambled_eggs"
+		},
+		{
+			"required": false,
+			"id": "croptopia:steamed_broccoli"
+		},
+		{
+			"required": false,
+			"id": "croptopia:steamed_green_beans"
+		},
+		{
+			"required": false,
+			"id": "croptopia:steamed_rice"
+		},
+		{
+			"required": false,
 			"id": "culturaldelights:avocado_toast"
 		},
 		{
@@ -227,6 +267,62 @@
 		{
 			"required": false,
 			"id": "moredelight:tomato_sandwich"
+		},
+		{
+			"required": false,
+			"id": "mynethersdelight:hotdog"
+		},
+		{
+			"required": false,
+			"id": "nethersdelight:nether_skewer"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:baconandeggsitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:carrotbreaditem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:carrotsoupitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:friedchickenitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:pickledbeetsitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:potatosoupitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodcore:pumpkinbreaditem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:creamedcornitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:creamofmushroomitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:herbbutterparsnipsitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:omeletitem"
+		},
+		{
+			"required": false,
+			"id": "pamhc2foodextended:roastedrootveggiemedleyitem"
 		},
 		{
 			"required": false,

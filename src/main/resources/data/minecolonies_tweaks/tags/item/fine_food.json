@@ -94,6 +94,10 @@
 		},
 		{
 			"required": false,
+			"id": "farmersdelight:apple_pie_slice"
+		},
+		{
+			"required": false,
 			"id": "farmersdelight:bacon_sandwich"
 		},
 		{
@@ -106,7 +110,15 @@
 		},
 		{
 			"required": false,
+			"id": "farmersdelight:cake_slice"
+		},
+		{
+			"required": false,
 			"id": "farmersdelight:chicken_sandwich"
+		},
+		{
+			"required": false,
+			"id": "farmersdelight:chocolate_pie_slice"
 		},
 		{
 			"required": false,
@@ -130,6 +142,10 @@
 		},
 		{
 			"required": false,
+			"id": "farmersdelight:melon_popsicle"
+		},
+		{
+			"required": false,
 			"id": "farmersdelight:mixed_salad"
 		},
 		{
@@ -147,6 +163,10 @@
 		{
 			"required": false,
 			"id": "farmersdelight:smoked_ham"
+		},
+		{
+			"required": false,
+			"id": "farmersdelight:sweet_berry_cheesecake_slice"
 		},
 		{
 			"required": false,

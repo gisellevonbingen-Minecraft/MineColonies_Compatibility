@@ -102,11 +102,11 @@
 		},
 		{
 			"required": false,
-			"id": "farmersdelight:honey_glazed_ham"
+			"id": "farmersdelight:gleaming_salad"
 		},
 		{
 			"required": false,
-			"id": "farmersdelight:honey_glazed_ham_block"
+			"id": "farmersdelight:honey_glazed_ham"
 		},
 		{
 			"required": false,
@@ -130,19 +130,11 @@
 		},
 		{
 			"required": false,
-			"id": "farmersdelight:roast_chicken_block"
-		},
-		{
-			"required": false,
 			"id": "farmersdelight:roasted_mutton_chops"
 		},
 		{
 			"required": false,
 			"id": "farmersdelight:shepherds_pie"
-		},
-		{
-			"required": false,
-			"id": "farmersdelight:shepherds_pie_block"
 		},
 		{
 			"required": false,
@@ -155,10 +147,6 @@
 		{
 			"required": false,
 			"id": "farmersdelight:stuffed_pumpkin"
-		},
-		{
-			"required": false,
-			"id": "farmersdelight:stuffed_pumpkin_block"
 		},
 		{
 			"required": false,

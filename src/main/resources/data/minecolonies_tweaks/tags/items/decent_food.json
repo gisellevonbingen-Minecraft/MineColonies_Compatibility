@@ -138,10 +138,6 @@
 		},
 		{
 			"required": false,
-			"id": "farmersdelight:apple_pie_slice"
-		},
-		{
-			"required": false,
 			"id": "farmersdelight:bacon_and_eggs"
 		},
 		{
@@ -151,18 +147,6 @@
 		{
 			"required": false,
 			"id": "farmersdelight:bone_broth"
-		},
-		{
-			"required": false,
-			"id": "farmersdelight:cake_slice"
-		},
-		{
-			"required": false,
-			"id": "farmersdelight:chocolate_pie"
-		},
-		{
-			"required": false,
-			"id": "farmersdelight:chocolate_pie_slice"
 		},
 		{
 			"required": false,
@@ -198,10 +182,6 @@
 		},
 		{
 			"required": false,
-			"id": "farmersdelight:melon_popsicle"
-		},
-		{
-			"required": false,
 			"id": "farmersdelight:mushroom_rice"
 		},
 		{
@@ -211,14 +191,6 @@
 		{
 			"required": false,
 			"id": "farmersdelight:stuffed_potato"
-		},
-		{
-			"required": false,
-			"id": "farmersdelight:sweet_berry_cheesecake"
-		},
-		{
-			"required": false,
-			"id": "farmersdelight:sweet_berry_cheesecake_slice"
 		},
 		{
 			"required": false,
